@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-29T10:54:22.992773+00:00",
+  "fetchedAt": "2026-11-29T19:06:58.024653+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,21 +38,21 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 0,
+  "unmappedAirspacePrograms": 1,
   "airports": [
     {
-      "code": "LGA",
-      "name": "La Guardia",
+      "code": "SFO",
+      "name": "San Francisco International",
       "events": [
         {
-          "type": "Airport closure",
-          "reason": "!LGA 11/452 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2611290604-2611291100",
-          "start": "2026-11-29T06:04:00Z",
-          "end": "2026-11-29T11:00:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-11-29T06:09:43Z",
-          "advisoryUrl": null
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2026-11-29T16:30:00Z",
+          "end": "2026-11-30T07:59:00Z",
+          "averageDelayMinutes": 96.0,
+          "maximumDelayMinutes": 213,
+          "updatedAt": "2026-11-29T14:09:07Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=50&adv_date=11292026&facId=SFO&title=ATCSCC ADVZY 050 SFO/ZOA 11/29/2026 CDM GROUND DELAY PROGRAM&titleDate=11/29/2026"
         }
       ]
     }
