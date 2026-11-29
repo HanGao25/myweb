@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-11-29T02:33:17.506438+00:00",
+  "fetchedAt": "2026-11-29T10:54:22.992773+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,5 +39,22 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": []
+  "airports": [
+    {
+      "code": "LGA",
+      "name": "La Guardia",
+      "events": [
+        {
+          "type": "Airport closure",
+          "reason": "!LGA 11/452 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2611290604-2611291100",
+          "start": "2026-11-29T06:04:00Z",
+          "end": "2026-11-29T11:00:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-11-29T06:09:43Z",
+          "advisoryUrl": null
+        }
+      ]
+    }
+  ]
 }
