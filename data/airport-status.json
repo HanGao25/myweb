@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-02T13:45:24.766521+00:00",
+  "fetchedAt": "2026-12-03T16:26:36.473258+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,5 +39,54 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": []
+  "airports": [
+    {
+      "code": "DEN",
+      "name": "Denver International",
+      "events": [
+        {
+          "type": "Ground stop",
+          "reason": "snow or ice",
+          "start": "2026-12-03T15:34:00Z",
+          "end": "2026-12-03T16:45:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-03T15:45:04Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=48&adv_date=12032026&facId=DEN&title=ATCSCC ADVZY 048 DEN/ZDV 12/03/2026 CDM GROUND STOP&titleDate=12/03/2026"
+        }
+      ]
+    },
+    {
+      "code": "DFW",
+      "name": "Dallas/Ft Worth International",
+      "events": [
+        {
+          "type": "Ground stop",
+          "reason": "wind",
+          "start": "2026-12-03T15:35:00Z",
+          "end": "2026-12-03T17:00:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-03T15:47:45Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=49&adv_date=12032026&facId=DFW&title=ATCSCC ADVZY 049 DFW/ZFW 12/03/2026 CDM GROUND STOP&titleDate=12/03/2026"
+        }
+      ]
+    },
+    {
+      "code": "SFO",
+      "name": "San Francisco International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "low ceilings",
+          "start": "2026-12-03T16:15:00Z",
+          "end": "2026-12-04T01:59:00Z",
+          "averageDelayMinutes": 51.0,
+          "maximumDelayMinutes": 176,
+          "updatedAt": "2026-12-03T13:32:16Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=27&adv_date=12032026&facId=SFO&title=ATCSCC ADVZY 027 SFO/ZOA 12/03/2026 CDM GROUND DELAY PROGRAM&titleDate=12/03/2026"
+        }
+      ]
+    }
+  ]
 }
