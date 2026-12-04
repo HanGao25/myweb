@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-04T08:59:03.056250+00:00",
+  "fetchedAt": "2026-12-04T17:51:46.832814+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -41,18 +41,18 @@
   "unmappedAirspacePrograms": 0,
   "airports": [
     {
-      "code": "LGA",
-      "name": "La Guardia",
+      "code": "ATL",
+      "name": "Hartsfield-Jackson Atlanta International",
       "events": [
         {
-          "type": "Airport closure",
-          "reason": "!LGA 12/054 LGA AD AP CLSD EXC HEL 30MIN \rPPR 718-533-3700 2612040614-2612041100",
-          "start": "2026-12-04T06:14:00Z",
-          "end": "2026-12-04T11:00:00Z",
+          "type": "Ground stop",
+          "reason": "thunderstorms",
+          "start": "2026-12-04T16:58:00Z",
+          "end": "2026-12-04T18:45:00Z",
           "averageDelayMinutes": null,
           "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-04T06:19:14Z",
-          "advisoryUrl": null
+          "updatedAt": "2026-12-04T17:20:54Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=61&adv_date=12042026&facId=ATL&title=ATCSCC ADVZY 061 ATL/ZTL 12/04/2026 CDM GROUND STOP&titleDate=12/04/2026"
         }
       ]
     }
