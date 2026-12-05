@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-05T00:50:03.073993+00:00",
+  "fetchedAt": "2026-12-05T08:55:43.172895+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,22 +39,5 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": [
-    {
-      "code": "PHX",
-      "name": "Phoenix Sky Harbor International",
-      "events": [
-        {
-          "type": "Ground stop",
-          "reason": "thunderstorms",
-          "start": "2026-12-04T23:13:00Z",
-          "end": "2026-12-05T01:15:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-05T00:22:55Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=1&adv_date=12052026&facId=PHX&title=ATCSCC ADVZY 001 PHX/ZAB 12/05/2026 CDM GROUND STOP&titleDate=12/05/2026"
-        }
-      ]
-    }
-  ]
+  "airports": []
 }
