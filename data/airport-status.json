@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T07:11:41.939942+00:00",
+  "fetchedAt": "2026-12-06T16:32:43.505843+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,5 +39,22 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": []
+  "airports": [
+    {
+      "code": "DEN",
+      "name": "Denver International",
+      "events": [
+        {
+          "type": "Ground stop",
+          "reason": "snow or ice",
+          "start": "2026-12-06T15:29:00Z",
+          "end": "2026-12-06T16:45:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-06T15:41:47Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=51&adv_date=12062026&facId=DEN&title=ATCSCC ADVZY 051 DEN/ZDV 12/06/2026 CDM GROUND STOP&titleDate=12/06/2026"
+        }
+      ]
+    }
+  ]
 }
