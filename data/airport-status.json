@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-06T16:32:43.505843+00:00",
+  "fetchedAt": "2026-12-06T22:53:20.409391+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -41,18 +41,18 @@
   "unmappedAirspacePrograms": 0,
   "airports": [
     {
-      "code": "DEN",
-      "name": "Denver International",
+      "code": "ATL",
+      "name": "Hartsfield-Jackson Atlanta International",
       "events": [
         {
           "type": "Ground stop",
-          "reason": "snow or ice",
-          "start": "2026-12-06T15:29:00Z",
-          "end": "2026-12-06T16:45:00Z",
+          "reason": "thunderstorms",
+          "start": "2026-12-06T22:25:00Z",
+          "end": "2026-12-06T23:15:00Z",
           "averageDelayMinutes": null,
           "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-06T15:41:47Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=51&adv_date=12062026&facId=DEN&title=ATCSCC ADVZY 051 DEN/ZDV 12/06/2026 CDM GROUND STOP&titleDate=12/06/2026"
+          "updatedAt": "2026-12-06T22:36:58Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=85&adv_date=12062026&facId=ATL&title=ATCSCC ADVZY 085 ATL/ZTL 12/06/2026 CDM GROUND STOP&titleDate=12/06/2026"
         }
       ]
     }
