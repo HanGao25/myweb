@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-07T04:08:52.621914+00:00",
+  "fetchedAt": "2026-12-07T16:03:06.672266+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -41,34 +41,18 @@
   "unmappedAirspacePrograms": 0,
   "airports": [
     {
-      "code": "ATL",
-      "name": "Hartsfield-Jackson Atlanta International",
+      "code": "IAD",
+      "name": "Washington Dulles International",
       "events": [
         {
-          "type": "Ground delay program",
-          "reason": "thunderstorms",
-          "start": "2026-12-07T01:00:00Z",
-          "end": "2026-12-07T04:59:00Z",
-          "averageDelayMinutes": 84.0,
-          "maximumDelayMinutes": 712,
-          "updatedAt": "2026-12-07T00:59:55Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=7&adv_date=12072026&facId=ATL&title=ATCSCC ADVZY 007 ATL/ZTL 12/07/2026 CDM GROUND DELAY PROGRAM&titleDate=12/07/2026"
-        }
-      ]
-    },
-    {
-      "code": "SFO",
-      "name": "San Francisco International",
-      "events": [
-        {
-          "type": "Ground delay program",
-          "reason": "other",
-          "start": "2026-12-07T03:00:00Z",
-          "end": "2026-12-07T07:00:00Z",
-          "averageDelayMinutes": 55.0,
-          "maximumDelayMinutes": 111,
-          "updatedAt": "2026-12-06T23:59:40Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=1&adv_date=12062026&facId=SFO&title=ATCSCC ADVZY 001 SFO/ZOA 12/06/2026 CDM GROUND DELAY PROGRAM&titleDate=12/06/2026"
+          "type": "Ground stop",
+          "reason": "wind",
+          "start": "2026-12-07T15:11:00Z",
+          "end": "2026-12-07T16:15:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-07T15:28:32Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=43&adv_date=12072026&facId=IAD&title=ATCSCC ADVZY 043 IAD/ZDC 12/07/2026 CDM GROUND STOP&titleDate=12/07/2026"
         }
       ]
     }
