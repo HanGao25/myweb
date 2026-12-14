@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-13T08:07:09.415801+00:00",
+  "fetchedAt": "2026-12-14T00:02:16.996488+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,5 +39,22 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": []
+  "airports": [
+    {
+      "code": "DFW",
+      "name": "Dallas/Ft Worth International",
+      "events": [
+        {
+          "type": "Ground stop",
+          "reason": "STAFFING",
+          "start": "2026-12-13T23:03:00Z",
+          "end": "2026-12-14T00:15:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-13T23:18:31Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=89&adv_date=12132026&facId=DFW&title=ATCSCC ADVZY 089 DFW/ZFW 12/13/2026 CDM GROUND STOP&titleDate=12/13/2026"
+        }
+      ]
+    }
+  ]
 }
