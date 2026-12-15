@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-14T13:49:01.537530+00:00",
+  "fetchedAt": "2026-12-15T11:19:11.231361+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,22 +39,5 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": [
-    {
-      "code": "MCO",
-      "name": "Orlando International",
-      "events": [
-        {
-          "type": "Ground stop",
-          "reason": "thunderstorms",
-          "start": "2026-12-14T13:01:00Z",
-          "end": "2026-12-14T14:30:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-14T13:17:08Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=34&adv_date=12142026&facId=MCO&title=ATCSCC ADVZY 034 MCO/ZJX 12/14/2026 CDM GROUND STOP&titleDate=12/14/2026"
-        }
-      ]
-    }
-  ]
+  "airports": []
 }
