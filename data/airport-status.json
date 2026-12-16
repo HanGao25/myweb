@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-16T16:16:18.150695+00:00",
+  "fetchedAt": "2026-12-16T23:12:45.889756+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,5 +39,70 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": []
+  "airports": [
+    {
+      "code": "BOS",
+      "name": "General Edward Lawrence Logan International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2026-12-16T22:10:00Z",
+          "end": "2026-12-17T05:59:00Z",
+          "averageDelayMinutes": 105.0,
+          "maximumDelayMinutes": 1440,
+          "updatedAt": "2026-12-16T22:08:52Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=112&adv_date=12162026&facId=BOS&title=ATCSCC ADVZY 112 BOS/ZBW 12/16/2026 CDM GROUND DELAY PROGRAM&titleDate=12/16/2026"
+        }
+      ]
+    },
+    {
+      "code": "EWR",
+      "name": "Newark International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2026-12-16T22:35:00Z",
+          "end": "2026-12-17T03:59:00Z",
+          "averageDelayMinutes": 81.0,
+          "maximumDelayMinutes": 166,
+          "updatedAt": "2026-12-16T22:35:23Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=116&adv_date=12162026&facId=EWR&title=ATCSCC ADVZY 116 EWR/ZNY 12/16/2026 CDM GROUND DELAY PROGRAM&titleDate=12/16/2026"
+        }
+      ]
+    },
+    {
+      "code": "JFK",
+      "name": "John F Kennedy International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2026-12-16T22:00:00Z",
+          "end": "2026-12-17T02:59:00Z",
+          "averageDelayMinutes": 76.0,
+          "maximumDelayMinutes": 140,
+          "updatedAt": "2026-12-16T19:52:05Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=99&adv_date=12162026&facId=JFK&title=ATCSCC ADVZY 099 JFK/ZNY 12/16/2026 CDM GROUND DELAY PROGRAM&titleDate=12/16/2026"
+        }
+      ]
+    },
+    {
+      "code": "LGA",
+      "name": "La Guardia",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2026-12-16T18:44:00Z",
+          "end": "2026-12-17T04:59:00Z",
+          "averageDelayMinutes": 88.0,
+          "maximumDelayMinutes": 228,
+          "updatedAt": "2026-12-16T18:46:51Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=95&adv_date=12162026&facId=LGA&title=ATCSCC ADVZY 095 LGA/ZNY 12/16/2026 CDM GROUND DELAY PROGRAM&titleDate=12/16/2026"
+        }
+      ]
+    }
+  ]
 }
