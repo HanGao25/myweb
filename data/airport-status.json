@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-17T16:51:50.835485+00:00",
+  "fetchedAt": "2026-12-17T21:05:19.932577+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,23 +38,6 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 1,
-  "airports": [
-    {
-      "code": "MIA",
-      "name": "Miami International",
-      "events": [
-        {
-          "type": "Ground stop",
-          "reason": "thunderstorms",
-          "start": "2026-12-17T16:11:00Z",
-          "end": "2026-12-17T17:30:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-17T16:24:13Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=74&adv_date=12172026&facId=MIA&title=ATCSCC ADVZY 074 MIA/ZMA 12/17/2026 CDM GROUND STOP&titleDate=12/17/2026"
-        }
-      ]
-    }
-  ]
+  "unmappedAirspacePrograms": 0,
+  "airports": []
 }
