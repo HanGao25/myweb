@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-20T19:31:14.704317+00:00",
+  "fetchedAt": "2026-12-20T22:42:32.161476+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,6 +38,23 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 1,
-  "airports": []
+  "unmappedAirspacePrograms": 0,
+  "airports": [
+    {
+      "code": "SEA",
+      "name": "Seattle-Tacoma International",
+      "events": [
+        {
+          "type": "Ground stop",
+          "reason": "snow or ice",
+          "start": "2026-12-20T22:12:00Z",
+          "end": "2026-12-20T23:45:00Z",
+          "averageDelayMinutes": null,
+          "maximumDelayMinutes": null,
+          "updatedAt": "2026-12-20T22:34:32Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=90&adv_date=12202026&facId=SEA&title=ATCSCC ADVZY 090 SEA/ZSE 12/20/2026 CDM GROUND STOP&titleDate=12/20/2026"
+        }
+      ]
+    }
+  ]
 }
