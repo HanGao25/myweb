@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T01:46:06.237212+00:00",
+  "fetchedAt": "2026-12-24T08:39:49.182263+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,38 +39,5 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": [
-    {
-      "code": "JFK",
-      "name": "John F Kennedy International",
-      "events": [
-        {
-          "type": "Ground delay program",
-          "reason": "wind",
-          "start": "2026-12-23T23:00:00Z",
-          "end": "2026-12-24T04:59:00Z",
-          "averageDelayMinutes": 50.0,
-          "maximumDelayMinutes": 144,
-          "updatedAt": "2026-12-23T21:44:56Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=107&adv_date=12232026&facId=JFK&title=ATCSCC ADVZY 107 JFK/ZNY 12/23/2026 CDM GROUND DELAY PROGRAM&titleDate=12/23/2026"
-        }
-      ]
-    },
-    {
-      "code": "MSP",
-      "name": "Minneapolis-St Paul International/Wold-Chamberlain",
-      "events": [
-        {
-          "type": "Ground delay program",
-          "reason": "snow or ice",
-          "start": "2026-12-23T18:00:00Z",
-          "end": "2026-12-24T05:59:00Z",
-          "averageDelayMinutes": 134.0,
-          "maximumDelayMinutes": 257,
-          "updatedAt": "2026-12-23T17:27:56Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=82&adv_date=12232026&facId=MSP&title=ATCSCC ADVZY 082 MSP/ZMP 12/23/2026 CDM GROUND DELAY PROGRAM&titleDate=12/23/2026"
-        }
-      ]
-    }
-  ]
+  "airports": []
 }
