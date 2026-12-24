@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T16:19:49.316783+00:00",
+  "fetchedAt": "2026-12-24T21:25:29.588663+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -61,40 +61,30 @@
       "name": "John F Kennedy International",
       "events": [
         {
-          "type": "Ground stop",
+          "type": "Ground delay program",
           "reason": "wind",
-          "start": "2026-12-24T14:35:00Z",
-          "end": "2026-12-24T16:45:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-24T16:03:57Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=77&adv_date=12242026&facId=JFK&title=ATCSCC ADVZY 077 JFK/ZNY 12/24/2026 CDM GROUND STOP&titleDate=12/24/2026"
+          "start": "2026-12-24T16:09:00Z",
+          "end": "2026-12-25T04:59:00Z",
+          "averageDelayMinutes": 93.0,
+          "maximumDelayMinutes": 243,
+          "updatedAt": "2026-12-24T17:18:16Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=87&adv_date=12242026&facId=JFK&title=ATCSCC ADVZY 087 JFK/ZNY 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
         }
       ]
     },
     {
-      "code": "LGA",
-      "name": "La Guardia",
+      "code": "MSP",
+      "name": "Minneapolis-St Paul International/Wold-Chamberlain",
       "events": [
         {
-          "type": "Ground stop",
-          "reason": "wind",
-          "start": "2026-12-24T14:59:00Z",
-          "end": "2026-12-24T17:00:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-24T15:13:41Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=69&adv_date=12242026&facId=LGA&title=ATCSCC ADVZY 069 LGA/ZNY 12/24/2026 CDM GROUND STOP&titleDate=12/24/2026"
-        },
-        {
           "type": "Ground delay program",
-          "reason": "wind",
-          "start": "2026-12-24T14:00:00Z",
-          "end": "2026-12-24T23:59:00Z",
-          "averageDelayMinutes": 34.0,
-          "maximumDelayMinutes": 98,
-          "updatedAt": "2026-12-24T12:31:51Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=45&adv_date=12242026&facId=LGA&title=ATCSCC ADVZY 045 LGA/ZNY 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
+          "reason": "disabled aircraft on the runway",
+          "start": "2026-12-24T18:45:00Z",
+          "end": "2026-12-25T01:29:00Z",
+          "averageDelayMinutes": 63.0,
+          "maximumDelayMinutes": 144,
+          "updatedAt": "2026-12-24T17:45:40Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=89&adv_date=12242026&facId=MSP&title=ATCSCC ADVZY 089 MSP/ZMP 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
         }
       ]
     }
