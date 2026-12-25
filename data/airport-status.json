@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-24T21:25:29.588663+00:00",
+  "fetchedAt": "2026-12-25T01:40:36.412247+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -41,50 +41,18 @@
   "unmappedAirspacePrograms": 0,
   "airports": [
     {
-      "code": "EWR",
-      "name": "Newark International",
+      "code": "SFO",
+      "name": "San Francisco International",
       "events": [
         {
           "type": "Ground delay program",
           "reason": "wind",
-          "start": "2026-12-24T16:00:00Z",
-          "end": "2026-12-25T04:59:00Z",
-          "averageDelayMinutes": 216.0,
-          "maximumDelayMinutes": 685,
-          "updatedAt": "2026-12-24T15:55:30Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=76&adv_date=12242026&facId=EWR&title=ATCSCC ADVZY 076 EWR/ZNY 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
-        }
-      ]
-    },
-    {
-      "code": "JFK",
-      "name": "John F Kennedy International",
-      "events": [
-        {
-          "type": "Ground delay program",
-          "reason": "wind",
-          "start": "2026-12-24T16:09:00Z",
-          "end": "2026-12-25T04:59:00Z",
-          "averageDelayMinutes": 93.0,
-          "maximumDelayMinutes": 243,
-          "updatedAt": "2026-12-24T17:18:16Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=87&adv_date=12242026&facId=JFK&title=ATCSCC ADVZY 087 JFK/ZNY 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
-        }
-      ]
-    },
-    {
-      "code": "MSP",
-      "name": "Minneapolis-St Paul International/Wold-Chamberlain",
-      "events": [
-        {
-          "type": "Ground delay program",
-          "reason": "disabled aircraft on the runway",
-          "start": "2026-12-24T18:45:00Z",
-          "end": "2026-12-25T01:29:00Z",
-          "averageDelayMinutes": 63.0,
-          "maximumDelayMinutes": 144,
-          "updatedAt": "2026-12-24T17:45:40Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=89&adv_date=12242026&facId=MSP&title=ATCSCC ADVZY 089 MSP/ZMP 12/24/2026 CDM GROUND DELAY PROGRAM&titleDate=12/24/2026"
+          "start": "2026-12-25T01:00:00Z",
+          "end": "2026-12-25T06:59:00Z",
+          "averageDelayMinutes": 71.0,
+          "maximumDelayMinutes": 159,
+          "updatedAt": "2026-12-25T00:10:56Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=14&adv_date=12252026&facId=SFO&title=ATCSCC ADVZY 014 SFO/ZOA 12/25/2026 CDM GROUND DELAY PROGRAM&titleDate=12/25/2026"
         }
       ]
     }
