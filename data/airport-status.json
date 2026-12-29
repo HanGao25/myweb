@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-29T17:51:10.509564+00:00",
+  "fetchedAt": "2026-12-29T23:24:49.379140+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,8 +38,24 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 4,
+  "unmappedAirspacePrograms": 0,
   "airports": [
+    {
+      "code": "BOS",
+      "name": "General Edward Lawrence Logan International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "other",
+          "start": "2026-12-29T22:00:00Z",
+          "end": "2026-12-30T04:59:00Z",
+          "averageDelayMinutes": 41.0,
+          "maximumDelayMinutes": 97,
+          "updatedAt": "2026-12-29T18:53:04Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=93&adv_date=12292026&facId=BOS&title=ATCSCC ADVZY 093 BOS/ZBW 12/29/2026 CDM GROUND DELAY PROGRAM&titleDate=12/29/2026"
+        }
+      ]
+    },
     {
       "code": "SFO",
       "name": "San Francisco International",
