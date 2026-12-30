@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-30T03:41:18.942788+00:00",
+  "fetchedAt": "2026-12-30T11:44:06.844797+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -39,32 +39,5 @@
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
   "unmappedAirspacePrograms": 0,
-  "airports": [
-    {
-      "code": "SFO",
-      "name": "San Francisco International",
-      "events": [
-        {
-          "type": "Ground stop",
-          "reason": "wind",
-          "start": "2026-12-30T03:14:00Z",
-          "end": "2026-12-30T04:30:00Z",
-          "averageDelayMinutes": null,
-          "maximumDelayMinutes": null,
-          "updatedAt": "2026-12-30T03:25:59Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=33&adv_date=12302026&facId=SFO&title=ATCSCC ADVZY 033 SFO/ZOA 12/30/2026 CDM GROUND STOP&titleDate=12/30/2026"
-        },
-        {
-          "type": "Ground delay program",
-          "reason": "wind",
-          "start": "2026-12-30T02:30:00Z",
-          "end": "2026-12-30T07:59:00Z",
-          "averageDelayMinutes": 286.0,
-          "maximumDelayMinutes": 910,
-          "updatedAt": "2026-12-30T02:38:52Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=31&adv_date=12302026&facId=SFO&title=ATCSCC ADVZY 031 SFO/ZOA 12/30/2026 CDM GROUND DELAY PROGRAM&titleDate=12/30/2026"
-        }
-      ]
-    }
-  ]
+  "airports": []
 }
