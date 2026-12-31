@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-30T19:22:17.488119+00:00",
+  "fetchedAt": "2026-12-31T00:36:34.320198+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,7 +38,7 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 3,
+  "unmappedAirspacePrograms": 0,
   "airports": [
     {
       "code": "LAS",
@@ -47,12 +47,12 @@
         {
           "type": "Ground delay program",
           "reason": "wind",
-          "start": "2026-12-30T19:00:00Z",
-          "end": "2026-12-31T02:59:00Z",
-          "averageDelayMinutes": 48.0,
-          "maximumDelayMinutes": 428,
-          "updatedAt": "2026-12-30T18:58:09Z",
-          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=95&adv_date=12302026&facId=LAS&title=ATCSCC ADVZY 095 LAS/ZLA 12/30/2026 CDM GROUND DELAY PROGRAM&titleDate=12/30/2026"
+          "start": "2026-12-30T22:45:00Z",
+          "end": "2026-12-31T07:59:00Z",
+          "averageDelayMinutes": 75.0,
+          "maximumDelayMinutes": 277,
+          "updatedAt": "2026-12-30T22:35:32Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=113&adv_date=12302026&facId=LAS&title=ATCSCC ADVZY 113 LAS/ZLA 12/30/2026 CDM GROUND DELAY PROGRAM&titleDate=12/30/2026"
         }
       ]
     },
