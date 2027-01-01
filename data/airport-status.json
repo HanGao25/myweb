@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T10:09:23.561522+00:00",
+  "fetchedAt": "2027-01-01T18:26:52.442915+00:00",
   "source": "https://nasstatus.faa.gov",
   "sources": {
     "airports": "https://nasstatus.faa.gov/api/airport-events",
@@ -38,6 +38,23 @@
     "YYZ"
   ],
   "coverage": "Active ground stops, ground delay programs, airport-wide closures, and airport-linked airspace flow programs. Excludes routine delays and GA-only notices. Regional AFPs, CTOPs, reroutes, and other advisories are not comprehensively covered.",
-  "unmappedAirspacePrograms": 0,
-  "airports": []
+  "unmappedAirspacePrograms": 1,
+  "airports": [
+    {
+      "code": "LAS",
+      "name": "Harry Reid International",
+      "events": [
+        {
+          "type": "Ground delay program",
+          "reason": "wind",
+          "start": "2027-01-01T16:55:00Z",
+          "end": "2027-01-02T07:59:00Z",
+          "averageDelayMinutes": 274.0,
+          "maximumDelayMinutes": 903,
+          "updatedAt": "2027-01-01T16:57:02Z",
+          "advisoryUrl": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=57&adv_date=01012027&facId=LAS&title=ATCSCC ADVZY 057 LAS/ZLA 01/01/2027 CDM GROUND DELAY PROGRAM&titleDate=01/01/2027"
+        }
+      ]
+    }
+  ]
 }
